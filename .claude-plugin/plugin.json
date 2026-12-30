@@ -1,6 +1,6 @@
 {
   "name": "nightporter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Set up Night Porter, read its queue and inbox, explain checks, take over jobs",
   "author": { "name": "Night Porter", "email": "hi@night-porter.com", "url": "https://night-porter.com" },
   "homepage": "https://night-porter.com",
